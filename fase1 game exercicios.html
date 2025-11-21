@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fase_game_exercicio</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        #fundo{
+            position: absolute;
+            height: 100dvh;
+            width: 100dvw;
+            top: 0;
+            left: 0;
+            background-color: rgb(197, 252, 233);
+        }
+        #quadro{
+            position: absolute;
+            top: 4%;
+            left: 5%;
+            height: 60dvh;
+            width: 90dvw;
+            background-color: whitesmoke;
+            border-radius: 6vh;
+            border: 5px solid gray;
+            text-align: center;
+        }
+        #sombra{
+            position: absolute;
+            top: 6%;
+            left: 6%;
+            height: 63dvh;
+            width: 91.5dvw;
+            background-color: rgba(128, 128, 128, 0.5);
+            border-radius: 6vh;
+        }
+        #dicas{
+            position: absolute;
+            top: 5%;
+            right: 5%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 2.2dvh;
+        }
+        #qst{
+            position: relative;
+            top: 2%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 2.5dvh;
+        }
+        #cnct{
+            position: relative;
+            top: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 2.5dvh;
+        }
+        #exrc{
+            position: relative;
+            top: 15%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 2.5dvh;
+        }
+        #nivel{
+            position: absolute;
+            bottom: 5%;
+            right: 5%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 2dvh;
+        }
+        #alt1{
+            position: absolute;
+            bottom: 18%;
+            left: 5%;
+            height: 10dvh;
+            width: 40dvw;
+            background-color: whitesmoke;
+            border-radius: 6vh;
+            border: 5px solid gray;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+        #alt2{
+            position: absolute;
+            bottom: 4%;
+            left: 5%;
+            height: 10dvh;
+            width: 40dvw;
+            background-color: whitesmoke;
+            border-radius: 6vh;
+            border: 5px solid gray;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+        #alt3{
+            position: absolute;
+            bottom: 18%;
+            right: 4.8%;
+            height: 10dvh;
+            width: 40dvw;
+            background-color: whitesmoke;
+            border-radius: 6vh;
+            border: 5px solid gray;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+        #alt4{
+            position: absolute;
+            bottom: 4%;
+            right: 4.8%;
+            height: 10dvh;
+            width: 40dvw;
+            background-color: whitesmoke;
+            border-radius: 6vh;
+            border: 5px solid gray;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+        #smbalt1{
+            position: absolute;
+            bottom: 17%;
+            left: 6%;
+            height: 11dvh;
+            width: 41dvw;
+            background-color: rgba(128, 128, 128, 0.5);
+            border-radius: 6vh;
+        }
+        #smbalt2{
+            position: absolute;
+            bottom: 3%;
+            left: 6%;
+            height: 11dvh;
+            width: 41dvw;
+            background-color: rgba(128, 128, 128, 0.5);
+            border-radius: 6vh;
+        }
+        #smbalt3{
+            position: absolute;
+            bottom: 17%;
+            right: 3.8%;
+            height: 11dvh;
+            width: 41dvw;
+            background-color: rgba(128, 128, 128, 0.5);
+            border-radius: 6vh;
+        }
+        #smbalt4{
+            position: absolute;
+            bottom: 3%;
+            right: 3.8%;
+            height: 11dvh;
+            width: 41dvw;
+            background-color: rgba(128, 128, 128, 0.5);
+            border-radius: 6vh;
+        }
+        .rsps{
+            position: relative;
+            top: 40%;
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 2dvh;
+        }
+        #btnco{
+            position: absolute;
+            width: 10%;
+            height: 5%;
+            bottom: 14.5%;
+            right: 45%;
+            background-color: rgba(0, 200, 0, 1);
+            border-radius: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #txtbtnco{
+            color: rgb(0, 0, 0);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        #btnpx{
+            position: absolute;
+            width: 10%;
+            height: 5%;
+            bottom: 36%;
+            right: 45%;
+            background-color: rgba(128, 128, 128, 1);
+            border-radius: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #txtbtnpx{
+            color: rgb(0, 0, 0);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .smbbtnco_px_dc{
+            width: 10%;
+            height: 5%;
+            background-color: rgba(128, 128, 128, 0.5);
+            border-radius: 6vh;
+        }
+        #smbbtnco{
+            position: absolute;
+            bottom: 14%;
+            right: 44.5%;
+        }
+        #smbbtnpx{
+            position: absolute;
+            bottom: 35.5%;
+            right: 44.5%;
+        }
+        #smbbtndc{
+            position: absolute;
+            bottom: 35.5%;
+            right: 69.5%;
+        }
+        #btndc{
+            position: absolute;
+            width: 10%;
+            height: 5%;
+            bottom: 36%;
+            right: 70%;
+            background-color: rgba(255, 230, 0, 1);
+            border-radius: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #txtbtndc{
+            color: rgb(0, 0, 0);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        @media screen and (max-width: 768px){
+            .rsps{
+                font-size: 1.5dvh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="fundo">
+        <div id="sombra"></div>
+        <div id="quadro">
+            <div id="qst">QUESTÃO:1</div>
+            <div id="dicas">DICAS:0</div>
+            <div id="cnct">CONTEÚDO ENVOLVIDO: Lorem ipsum dolor sit</div>
+            <div id="exrc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque saepe atque possimus temporibus error esse, nobis in aliquam numquam iure at quia minima reprehenderit est aspernatur nostrum asperiores minus alias.</div>
+            <div id="nivel">NÍVEL: Lorem ipsum</div>
+        </div>
+        <div id="smbalt1"></div>
+        <div id="smbalt2"></div>
+        <div id="smbalt3"></div>
+        <div id="smbalt4"></div>
+        <div id="alt1" onclick="verresp(1)">
+            <div class="rsps" id="rsps1" onclick="verresp(1)">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam, consectetur. Quod totam voluptates libero quibusdam.</div>
+        </div>
+        <div id="alt2" onclick="verresp(2)">
+            <div class="rsps" id="rsps2" onclick="verresp(2)">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam, consectetur. Quod totam voluptates libero quibusdam.</div>
+        </div>
+        <div id="smbbtnco" class="smbbtnco_px_dc"></div>
+        <div id="smbbtnpx" class="smbbtnco_px_dc"></div>
+        <div id="smbbtndc" class="smbbtnco_px_dc"></div>
+        <div id="btnco" onclick="verco()"><div id="txtbtnco">Conf.</div></div>
+        <div id="btnpx" onclick="verfm()"><div id="txtbtnpx">Prox.</div></div>
+        <div id="btndc" onclick="verdc()"><div id="txtbtndc">Dicas</div></div>
+        <div id="alt3" onclick="verresp(3)">
+            <div class="rsps" id="rsps3" onclick="verresp(3)">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam, consectetur. Quod totam voluptates libero quibusdam.</div>
+        </div>
+        <div id="alt4" onclick="verresp(4)">
+            <div class="rsps" id="rsps4" onclick="verresp(4)">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam, consectetur. Quod totam voluptates libero quibusdam.</div>
+        </div>
+    </div>
+    <script src="js fase1 game exercicios site.js"></script>
+</body>
+</html>

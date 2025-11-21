@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game_exercicios</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        #fundo{
+            position: absolute;
+            height: 100dvh;
+            width: 100dvw;
+            top: 0;
+            left: 0;
+            background-color: rgb(197, 252, 233);
+        }
+        #est1{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            height: 100dvh;
+            width: 30%;
+            background-color: rgba(255, 228, 196, 0.8);
+        }
+        #estg1{
+            position: absolute;
+            top: 6%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.5vw;
+        }
+        #brg1{
+            position: absolute;
+            top: 8%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #estg2{
+            position: absolute;
+            top: 12%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brg2{
+            position: absolute;
+            top: 14%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #estg3{
+            position: absolute;
+            top: 18%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brg3{
+            position: absolute;
+            top: 20%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #estg4{
+            position: absolute;
+            top: 24%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brg4{
+            position: absolute;
+            top: 26%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #estg5{
+            position: absolute;
+            top: 30%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brg5{
+            position: absolute;
+            top: 32%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #estg6{
+            position: absolute;
+            top: 36%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brg6{
+            position: absolute;
+            top: 38%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        .fases{
+            width: 8%;
+            padding-top: 8%;
+            background-color: rgba(128, 128, 128, 0.4);
+            border-radius: 100%;
+            cursor: pointer;
+        }
+        #fase1{
+            position: absolute;
+            bottom: 10%;
+            right: 40%;
+        }
+        #fase2{
+            position: absolute;
+            bottom: 25%;
+            right: 50%;
+        }
+        #fase3{
+            position: absolute;
+            bottom: 35%;
+            right: 40%;
+        }
+        #fase4{
+            position: absolute;
+            top: 35%;
+            right: 50%;
+        }
+        #fase5{
+            position: absolute;
+            top: 25%;
+            right: 40%;
+        }
+        #fase6{
+            position: absolute;
+            top: 10%;
+            right: 50%;
+        }
+        #dicas{
+            position: absolute;
+            top: 1%;
+            right: 32.5%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.8vw;
+        }
+        #est2{
+            position: absolute;
+            top: 0px;
+            right: 0px;
+            height: 100dvh;
+            width: 30%;
+            background-color: rgba(255, 228, 196, 0.8);
+        }
+        #estg{
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.8vw;
+        }
+        #esth{
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.8vw;
+        }
+        #est1{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            height: 100dvh;
+            width: 30%;
+            background-color: rgba(255, 228, 196, 0.8);
+        }
+        #esth1{
+            position: absolute;
+            top: 6%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.5vw;
+        }
+        #brh1{
+            position: absolute;
+            top: 8%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #esth2{
+            position: absolute;
+            top: 12%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brh2{
+            position: absolute;
+            top: 14%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #esth3{
+            position: absolute;
+            top: 18%;
+            left: 10%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 1.4vw;
+        }
+        #brh3{
+            position: absolute;
+            top: 20%;
+            left: 10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        #voltar{
+            position: absolute;
+            color: rgb(129, 63, 0);
+            bottom: 0.5%;
+            left: 1%;
+            font-size: 2.2vw;
+            cursor: pointer;
+            z-index: 1;
+        }
+        #botrest{
+            position: absolute;
+            width: 90%;
+            height: 8%;
+            bottom: 0.5%;
+            right: 4%;
+            background-color: rgb(210, 50, 50);
+            border-radius: 10px;
+            border: 0.5vh solid rgb(255, 100, 100);
+            color: white;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #txtrstbtn{
+            font-size: 2.5vw;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="fundo">
+        <div id="est1">
+            <div id="estg">NÍVEIS:</div>
+            <div id="estg1">FASE 1:</div>
+            <progress id="brg1" value="0" max="100"></progress>
+            <div id="estg2">FASE 2:</div>
+            <progress id="brg2" value="0" max="100"></progress>
+            <div id="estg3">FASE 3:</div>
+            <progress id="brg3" value="0" max="100"></progress>
+            <div id="estg4">FASE 4:</div>
+            <progress id="brg4" value="0" max="100"></progress>
+            <div id="estg5">FASE 5:</div>
+            <progress id="brg5" value="0" max="100"></progress>
+            <div id="estg6">FASE 6:</div>
+            <progress id="brg6" value="0" max="100"></progress>
+        </div>
+        <div id="fase1" class="fases" onclick="verifica(1)"></div>
+        <div id="fase2" class="fases" onclick="verifica(2)"></div>
+        <div id="fase3" class="fases" onclick="verifica(3)"></div>
+        <div id="fase4" class="fases" onclick="verifica(4)"></div>
+        <div id="fase5" class="fases" onclick="verifica(5)"></div>
+        <div id="fase6" class="fases" onclick="verifica(6)"></div>
+        <div id="dicas">DICAS:0</div>
+        <div id="est2">
+            <div id="esth">ESTATÍSTICAS GERAIS</div>
+            <div id="esth1">ACERTOS NA ÚLTIMA FASE:</div>
+            <progress id="brh1" value="0" max="100"></progress>
+            <div id="esth2">DESEMPENHO:</div>
+            <progress id="brh2" value="0" max="100"></progress>
+            <div id="esth3">CONCLUSÃO DOS NÍVEIS:</div>
+            <progress id="brh3" value="0" max="100"></progress>
+            <div id="botrest" ondblclick="restnvs()"><div id="txtrstbtn">RESETAR NÍVEIS</div></div>
+        </div>
+        <div id="voltar" onclick="volta()">&larrhk; voltar</div>
+    </div>
+    <script src="js game exercicios site.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu_aprofundamento</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        #fundo{
+            position: absolute;
+            height: 100dvh;
+            width: 100dvw;
+            top: 0;
+            left: 0;
+            background-color: rgb(218, 197, 159);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #smbflh{
+            position: absolute;
+            left: 5%;
+            height: 100vh;
+            width: 92vw;
+            background-color: rgba(0, 0, 0, 0.4);
+            border-radius: 15px;
+        }
+        #ovrflh{
+            position: absolute;
+            left: 5%;
+            height: 100vh;
+            width: 91vw;
+            background-color: rgb(214, 214, 214);
+            border-radius: 15px;
+        }
+        #flh{
+            height: 100vh;
+            width: 91vw;
+            background-color: whitesmoke;
+            z-index: 2;
+            border-radius: 15px;
+            display: flex;
+        }
+        #txtgr{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            position: relative;
+            font-size: 5dvh;
+            top: 2.5%;
+            left: 8%;
+        }
+        .txtgrl{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            position: relative;
+            font-size: 2.8dvh;
+            left: 15%;
+        }
+        .txtgrlgr{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            position: relative;
+            font-size: 3.5dvh;
+            left: 10%;
+        }
+        #txtprofe{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            position: relative;
+            font-size: 2.5vw;
+            left: 1%;
+            top: 22%;
+        }
+        #voltar{
+            position: absolute;
+            color: rgb(129, 63, 0);
+            top: 0.5%;
+            left: 1%;
+            font-size: 2.2vw;
+            cursor: pointer;
+            z-index: 2;
+        }
+        @media screen and (max-width: 768px){
+            #txtgrl{
+                font-size: 1.5dvh;
+            }
+            .txtgrl{
+                font-size: 1.5dvh;
+            }
+            .txtgrlgr{
+                font-size: 1.5dvh;
+            }
+            #voltar{
+                font-size: 2dvh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <script src="js menu aprofundamento.js"></script>
+    <div id="fundo">
+        <div id="smbflh"></div>
+        <div id="ovrflh"></div>
+        <div id="flh">
+            <div id="txtflh">
+                <h1 id="txtgr">Vídeos relevantes:</h1>
+                <h2 class="txtgrlgr">Sobre o Teorema de Pitágoras:</h2>
+                <a class="txtgrl" href="https://youtu.be/DD06fT-xdtI?si=iVyYVUrhP-G_-zq8">Vídeo sobre o conteúdo</a>
+                <h2 class="txtgrl">Créditos: Dicasdemat Sandro Curió</h2>
+                <h2 class="txtgrlgr">Sobre as relações métricas:</h2>
+                <a class="txtgrl" href="https://youtu.be/mFszQZAke7o?si=_xohNatXlxQWdk0l">Vídeo sobre o conteúdo</a>
+                <h2 class="txtgrl">Créditos: Gis com Giz Matemática</h2>
+                <div id="txtprofe">Caso tenha sugestões de material envie para esse email: cnt.site.cgl@Gmail.com</div>
+            </div>
+        </div>
+        <div id="voltar" onclick="volta()">&larrhk; voltar</div>
+    </div>
+</body>
+</html>

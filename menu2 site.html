@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teorema_de_pitagoras</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            top: 0;
+            background-color: rgb(218, 197, 159);
+        }
+        #voltar{
+            position: absolute;
+            color: rgb(129, 63, 0);
+            top: 0.5%;
+            left: 1%;
+            font-size: 2.2vw;
+            cursor: pointer;
+            z-index: 1;
+        }
+        #setas{
+            position: absolute;
+            top: 0.8%;
+            right: 1%;
+            color: rgb(129, 63, 0);
+            font-size: 2.2vw;
+            z-index: 1;
+        }
+        .slider{
+            margin: 0 auto;
+            width: 100dvw;
+            height: 100dvh;
+            overflow: hidden;
+        }
+        .slides{
+            width: 400%;
+            height: 700px;
+            display: flex;
+        }
+        .slides input{
+            display: none;
+        }
+        .slide{
+            width: 25%;
+            position: relative;
+            transition: 1s;
+        }
+        .slide img{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100dvw;
+            height: 100dvh;
+        }
+        .manual-navigation{
+            position: absolute;
+            width: 100dvw;
+            bottom: 5px;
+            display: flex;
+            justify-content: center;
+        }
+        .manual-btn{
+            border: 2px solid #000000;
+            padding: 5px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+        .manual-btn:not(:last-child){
+            margin-right: 40px;
+        }
+        .manual-btn:hover{
+            background-color: #000000;
+        }
+        #radio1:checked ~ .first{
+            margin-left: 0;
+        }
+        #radio2:checked ~ .first{
+            margin-left: -25%;
+        }
+        #radio3:checked ~ .first{
+            margin-left: -50%;
+        }
+        #radio4:checked ~ .first{
+            margin-left: -75%;
+        }
+    </style>
+</head>
+<body>
+    <div id="voltar" onclick="volta()">&larrhk; voltar</div>
+    <div id="setas">Use as setinhas para passar o conteúdo</div>
+    <div class="slider">
+
+        <div class="slides">
+            <input type="radio" name="radio-btn" id="radio1">
+            <input type="radio" name="radio-btn" id="radio2">
+            <input type="radio" name="radio-btn" id="radio3">
+            <input type="radio" name="radio-btn" id="radio4">
+
+            <div class="slide first">
+                <img src="SLIDE21.png" alt="">
+            </div>
+            <div class="slide">
+                <img src="SLIDE22.png" alt="">
+            </div>
+            <div class="slide">
+                <img src="SLIDE23.png" alt="">
+            </div>
+            <div class="slide">
+                <img src="SLIDE24.png" alt="">
+            </div>
+        </div>
+        <div class="manual-navigation">
+            <label for="radio1" class="manual-btn" id="bm1" onclick="mdimg1()"></label>
+            <label for="radio2" class="manual-btn" id="bm2" onclick="mdimg2()"></label>
+            <label for="radio3" class="manual-btn" id="bm3" onclick="mdimg3()"></label>
+            <label for="radio4" class="manual-btn" id="bm4" onclick="mdimg4()"></label>
+        </div>
+    </div>
+    <script src="js nv menu1 site.js"></script>
+</body>
+</html>

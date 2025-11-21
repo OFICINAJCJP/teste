@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menus_site</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        #fundo{
+            position: absolute;
+            height: 100dvh;
+            width: 100dvw;
+            top: 0;
+            left: 0;
+            background-color: rgb(255, 255, 255);
+            z-index: -2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #Cabe{
+            position: absolute;
+            left: 0px;
+            top: 0px;
+            height: 19%;
+            width: 100dvw;
+            display: flex;
+            background-color: black;
+            align-items: center;
+            color: white;
+            justify-content: center;
+            font-size: 4vw;
+        }
+        #Menu{
+            position: absolute;
+            left: 1%;
+            bottom: 2%;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        #txtmenu{
+            color: rgb(0, 0, 0);
+            font-size: 3vw;
+        }
+        #Sbot1{
+            position: absolute;
+            left: 1.5%;
+            top: 10%;
+            height: 110%;
+            width: 80.5dvw;
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.267);
+            border-radius: 5px;
+            z-index: -1;
+        }
+        #Bot1{
+            position: absolute;
+            top: 28dvh;
+            height: 11%;
+            width: 80dvw;
+            display: flex;
+            background-color: green;
+            border: 5px solid darkgreen;
+            border-radius: 10px;
+            align-items: center;
+            color: white;
+            justify-content: center;
+            font-size: 2vw;
+        }
+        #Sbot2{
+            position: absolute;
+            left: 1.5%;
+            top: 10%;
+            height: 110%;
+            width: 80.5dvw;
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.267);
+            border-radius: 5px;
+            z-index: -1;
+        }
+        #Bot2{
+            position: absolute;
+            top: 44dvh;
+            height: 11%;
+            width: 80dvw;
+            display: flex;
+            background-color: green;
+            border: 5px solid darkgreen;
+            border-radius: 10px;
+            align-items: center;
+            color: white;
+            justify-content: center;
+            font-size: 2vw;
+        }
+        #Sbot3{
+            position: absolute;
+            left: 1.5%;
+            top: 10%;
+            height: 110%;
+            width: 80.5dvw;
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.267);
+            border-radius: 5px;
+            z-index: -1;
+        }
+        #Bot3{
+            position: absolute;
+            top: 60dvh;
+            height: 11%;
+            width: 80dvw;
+            display: flex;
+            background-color: green;
+            border: 5px solid darkgreen;
+            border-radius: 10px;
+            align-items: center;
+            color: white;
+            justify-content: center;
+            font-size: 2vw;
+        }
+        #Sbot4{
+            position: absolute;
+            left: 1.5%;
+            top: 10%;
+            height: 110%;
+            width: 80.5dvw;
+            display: flex;
+            background-color: rgba(0, 0, 0, 0.267);
+            border-radius: 5px;
+            z-index: -1;
+        }
+        #Bot4{
+            position: absolute;
+            top: 76dvh;
+            height: 11%;
+            width: 80dvw;
+            display: flex;
+            background-color: green;
+            border: 5px solid darkgreen;
+            border-radius: 10px;
+            align-items: center;
+            color: white;
+            justify-content: center;
+            font-size: 2vw;
+        }
+    </style>
+</head>
+<body>
+    <script src="js menus site.js"></script>
+    <div id="fundo">
+        <div id="Cabe">
+            <h1>ENSINO GEOMETRIA</h1>
+        </div>
+        <div id="Bot1" onmouseenter="bot1muda1()" onmouseleave="bot1muda2()" onclick="bot1enter()">
+            <div id="Sbot1"></div>
+            <h1>Relações do triângulo</h1>
+        </div>
+        <div id="Bot2" onmouseenter="bot2muda1()" onmouseleave="bot2muda2()"
+        onclick="bot2enter()">
+            <div id="Sbot2"></div>
+            <h1>Teorema de Pitágoras</h1>
+        </div>
+        <div id="Bot3" onmouseenter="bot3muda1()" onmouseleave="bot3muda2()"
+        onclick="bot3enter()">
+            <div id="Sbot3"></div>
+            <h1>Exercícios</h1>
+        </div>
+        <div id="Bot4" onmouseenter="bot4muda1()" onmouseleave="bot4muda2()" onclick="bot4enter()">
+            <div id="Sbot4"></div>
+            <h1>Aprofundamento</h1>
+        </div>
+    </div>
+</body>
+</html>

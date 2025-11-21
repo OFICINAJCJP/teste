@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game_exercicios</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        #fundo{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100dvw;
+            height: 100dvh;
+            background-color: rgb(74, 192, 192);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        #fundocabe{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            background-color: rgb(218, 197, 159);
+            height: 15dvh;
+            width: 100dvw;
+        }
+        #voltar{
+            position: absolute;
+            top: 1%;
+            left: 1%;
+            color: aliceblue;
+            font-size: 2.5dvh;
+            cursor: pointer;
+        }
+        #dicas{
+            position: absolute;
+            top: 1%;
+            right: 1%;
+            color: aliceblue;
+            font-size: 2.5dvh;
+        }
+        #fundorodp{
+            position: absolute;
+            bottom: 0px;
+            left: 0px;
+            background-color: rgb(218, 197, 159);
+            height: 15dvh;
+            width: 100dvw;
+        }
+        #cabe{
+            position: absolute;
+            top: 1%;
+            font-size: 3dvh;
+        }
+        .fases{
+            position: absolute;
+            width: 20dvw;
+            height: 25dvh;
+            top: 20%;
+            left: 10%;
+            background-color: rgb(10, 173, 10);
+            border: 5px solid rgb(12, 134, 12);
+            border-radius: 10%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 5dvh;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            cursor: pointer;
+        }
+        #fase1{
+            position: absolute;
+            top: 22.5%;
+            left: 15%;
+        }
+        #fase2{
+            position: absolute;
+            top: 22.5%;;
+            left: 40%;
+        }
+        #fase3{
+            position: absolute;
+            top: 22.5%;;
+            left: 65%;
+        }
+        #fase4{
+            position: absolute;
+            top: 52.5%;
+            left: 15%;
+        }
+        #fase5{
+            position: absolute;
+            top: 52.5%;
+            left: 40%;
+        }
+        #fase6{
+            position: absolute;
+            top: 52.5%;
+            left: 65%;
+        }
+        #tbr1{
+            position: absolute;
+            top: 50%;
+            left: 4%;
+            font-size: 2dvh;
+        }
+        #tbr2{
+            position: absolute;
+            top: 50%;
+            left: 39%;
+            font-size: 2dvh;
+        }
+        #tbr3{
+            position: absolute;
+            top: 50%;
+            left: 72%;
+            font-size: 2dvh;
+        }
+        #tbr4{
+            position: absolute;
+            bottom: 75%;
+            left: 4%;
+            font-size: 2dvh;
+        }
+        #tbr5{
+            position: absolute;
+            bottom: 75%;
+            left: 39%;
+            font-size: 2dvh;
+        }
+        #tbr6{
+            position: absolute;
+            bottom: 75%;
+            left: 72%;
+            font-size: 2dvh;
+        }
+        #tbr7{
+            position: absolute;
+            bottom: 25%;
+            left: 4%;
+            font-size: 2dvh;
+        }
+        #tbr8{
+            position: absolute;
+            bottom: 25%;
+            left: 39%;
+            font-size: 2dvh;
+        }
+        #tbr9{
+            position: absolute;
+            bottom: 25%;
+            left: 72%;
+            font-size: 2dvh;
+        }
+        .brrs{
+            position: absolute;
+            top: 50%;
+            left: -10%;
+            height: 4lvh;
+            width: 24lvw;
+        }
+        @media screen and (max-width: 768px){
+            .fases{
+                width: 25dvw;
+                height: 25dvh;
+                max-height: 200px;
+            }
+            #fase1{
+                position: absolute;
+                top: 22.5%;
+                left: 3%;
+            }
+            #fase2{
+                position: absolute;
+                top: 22.5%;;
+                left: 36.5%;
+            }
+            #fase3{
+                position: absolute;
+                top: 22.5%;;
+                left: 69%;
+            }
+            #fase4{
+                position: absolute;
+                top: 52.5%;
+                left: 3%;
+            }
+            #fase5{
+                position: absolute;
+                top: 52.5%;
+                left: 36.5%;
+            }
+            #fase6{
+                position: absolute;
+                top: 52.5%;
+                left: 69%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="fundo">
+        <div id="fundocabe">
+            <div id="voltar" onclick="voltar()">&larrhk; voltar</div>
+            <div id="dicas">Dicas: 0</div>
+            <div id="tbr1">Última:
+                <progress id="brh1" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr2">Desempenho:
+                <progress id="brh2" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr3">Conclusão:
+                <progress id="brh3" class="brrs" value="0" max="100"></progress>
+            </div>
+        </div>
+        <div id="cabe">Selecione a fase:</div>
+        <div id="fase1" class="fases" onclick="entrafase(1)">1</div>
+        <div id="fase2" class="fases" onclick="entrafase(2)">2</div>
+        <div id="fase3" class="fases" onclick="entrafase(3)">3</div>
+        <div id="fase4" class="fases" onclick="entrafase(4)">4</div>
+        <div id="fase5" class="fases" onclick="entrafase(5)">5</div>
+        <div id="fase6" class="fases" onclick="entrafase(6)">6</div>
+        <div id="fundorodp">
+            <div id="tbr4">Fase 1:
+                <progress id="brg1" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr5">Fase 2:
+                <progress id="brg2" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr6">Fase 3:
+                <progress id="brg3" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr7">Fase 4:
+                <progress id="brg4" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr8">Fase 5:
+                <progress id="brg5" class="brrs" value="0" max="100"></progress>
+            </div>
+            <div id="tbr9">Fase 6:
+                <progress id="brg6" class="brrs" value="0" max="100"></progress>
+            </div>
+        </div>
+    </div>
+    <script src="js nv game exercicios site.js"></script>
+</body>
+</html>

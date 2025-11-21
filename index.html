@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login_site</title>
+    <link rel="shortcut icon" href="ICONE SITE TRIGONOMETRIA.ico" type="image/x-icon">
+    <style>
+        #fundo{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100dvw;
+            height: 100dvh;
+            background-color: rgb(218, 197, 159);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-y: auto;
+        }
+        #cxtxtgr{
+            position: absolute;
+            top: 8%;
+            width: 75dvw;
+            height: 10dvh;
+            background-color: antiquewhite;
+            display: flex;
+            border-radius: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+        #txtgr{
+            color: green;
+            font-size: 3.2dvw;
+        }
+        #cxtxtpq{
+            position: absolute;
+            top: 20%;
+        }
+        #txtpq{
+            font: italic;
+            color: green;
+            font-size: 2.5dvh;
+        }
+        #cxaluno{
+            position: absolute;
+            top: 30dvh;
+            width: 60dvw;
+            height: 70dvh;
+            background-color: bisque;
+            border: 5px solid whitesmoke;
+            border-radius: 5%;
+            display: flex;
+            justify-content: center;
+        }
+        #cxprofe{
+            position: absolute;
+            top: 120dvh;
+            width: 60dvw;
+            height: 70dvh;
+            background-color: bisque;
+            border: 5px solid whitesmoke;
+            border-radius: 5%;
+            display: flex;
+            justify-content: center;
+        }
+        #cxtxtdesaluno{
+            position: absolute;
+            top: 6dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #Mmenu1{
+            font-size: 3dvh;
+            font: bolder;
+            position: absolute;
+            top: 0.5vh;
+        }
+        #mmenu1{
+            text-align: center;
+            font-size: 2.2dvh;
+            font: bolder;
+            position: absolute;
+            top: 8dvh;
+            width: 30dvw;
+        }
+        #mmenu2{
+            text-align: center;
+            font-size: 2.2dvh;
+            font: bolder;
+            position: absolute;
+            top: 20dvh;
+            width: 30dvw;
+        }
+        #cxtxtdesprofe{
+            position: absolute;
+            top: 6dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #Mmenu2{
+            font-size: 3dvh;
+            font: bolder;
+            position: absolute;
+            top: 0.5vh;
+        }
+        #mmenu4{
+            text-align: center;
+            font-size: 2.2dvh;
+            font: bolder;
+            position: absolute;
+            top: 8dvh;
+            width: 30dvw;
+        }
+        #mmenu5{
+            text-align: center;
+            font-size: 2.2dvh;
+            font: bolder;
+            position: absolute;
+            top: 20dvh;
+            width: 30dvw;
+        }
+        #bot1{
+            position: absolute;
+            bottom: 5dvh;
+            width: 55dvw;
+            height: 15dvh;
+            background-color: green;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: antiquewhite;
+            font-size: 2.5dvh;
+            border-radius: 10px;
+            border: 5px solid antiquewhite;
+        }
+        #bot2{
+            position: absolute;
+            bottom: 5dvh;
+            width: 55dvw;
+            height: 15dvh;
+            background-color: green;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: antiquewhite;
+            font-size: 2.5dvh;
+            border-radius: 10px;
+            border: 5px solid antiquewhite;
+        }
+        #filtroblur{
+            z-index: -1;
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100lvw;
+            height: 100lvh;
+            background-color: rgba(255, 255, 255, 0.65);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #login{
+            z-index: -1;
+            width: 45dvw;
+            height: 45dvh;
+            background-color: bisque;
+            border: 5px solid whitesmoke;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #txtlogin{
+            justify-content: center;
+            color: green;
+            font-size: 3dvh;
+            position: absolute;
+            top: 42.5%;
+        }
+        #txtsenha{
+            justify-content: center;
+            position: absolute;
+            bottom: 45%;
+            width: 22dvw;
+            height: 4dvh;
+            font-size: 1.5dvh;
+        }
+        #txtaviso{
+            position: absolute;
+            bottom: 62.5%;
+            font-size: 3dvh;
+            
+        }
+        @media screen and (max-width: 768px){
+            #txtaviso{
+                font-size: 1.5dvh;
+            }
+            #txtlogin{
+                font-size: 1.5dvh;
+            }
+        }
+        #bot3{
+            position: absolute;
+            bottom: 30%;
+            width: 30dvw;
+            height: 5.5dvh;
+            background-color: green;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: antiquewhite;
+            font-size: 2dvh;
+            border-radius: 10px;
+            border: 5px solid antiquewhite;
+        }
+        #bot4{
+            position: absolute;
+            top: 26%;
+            right: 26%;
+            width: 3dvw;
+            height: 3dvh;
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: antiquewhite;
+            font-size: 1.5dvh;
+            border-radius: 10px;
+            border: 5px solid antiquewhite;
+        }
+    </style>
+    <script src="js inicio site.js"></script>
+</head>
+<body>
+    <div id="fundo">
+        <div id="cxtxtgr">
+            <h1 id="txtgr">Bem vindo ao site para se aprender trigonometria</h1>
+        </div>
+        <div id="cxtxtpq">
+            <h2 id="txtpq">Selecione o modo que deseja usar o site:</h2>
+        </div>
+        <div id="cxaluno" onmouseenter="cxalunomd1()" onmouseleave="cxalunomd2()">
+            <div id="cxtxtalunogr">
+                <h1>Estudante</h1>
+            </div>
+            <div id="cxtxtdesaluno">
+                <h1 id="Mmenu1">Detalhes:</h1>
+                <h2 id="mmenu1">*Não pode ver as respostas dos exercícios antes</h2>
+                <h2 id="mmenu2">*Não pode sugerir adições de material</h2>
+            </div>
+            <div id="bot1" onmouseenter="bot1md1()" onmouseleave="bot1md2()" onclick="clickbot1()">Entrar como  estudante</div>
+    </div>
+    <div id="cxprofe" onmouseenter="cxprofemd1()" onmouseleave="cxprofemd2()">
+            <div id="cxtxtprofegr">
+                <h1>Professor</h1>
+            </div>
+            <div id="cxtxtdesprofe">
+                <h1 id="Mmenu2">Detalhes:</h1>
+                <h2 id="mmenu4">*Pode sugerir adições de exercícios</h2>
+                <h2 id="mmenu5">*Pode vizualizar as respostas dos exercícios</h2>
+            </div>
+            <div id="bot2" onmouseenter="bot2md1()" onmouseleave="bot2md2()" onclick="clickbot2()">Entrar como  professor</div>
+        </div>
+    </div>
+    <div id="filtroblur">
+        <div id="login">
+            <h2 id="txtlogin">Escreva a senha:</h2>
+            <h3 id="txtaviso">*Entrando como professor*</h3>
+            <input type="password" id="txtsenha">
+            <div id="bot3" onmouseenter="bot3md1()" onmouseleave="bot3md2()" onclick="clickbot3()">Confirmar</div>
+            <div id="bot4" onmouseenter="bot4md1()" onmouseleave="bot4md2()" onclick="clickbot4()">X</div>
+        </div>
+    </div>
+</body>
+</html>
